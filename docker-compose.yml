@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: docker.io/library/postgres:17
+    container_name: code-batlle-pg
+    ports:
+      - '5432:5432'
+    environment:
+      - POSTGRES_USER=docker
+      - POSTGRES_PASSWORD=docker
+      - POSTGRES_DB=code_batlle
+    volumes:
+      - code_batlle_pg_data:/var/lib/postgresql/data
+
+volumes:
+  code_batlle_pg_data:
