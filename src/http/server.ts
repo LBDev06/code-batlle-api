@@ -1,9 +1,5 @@
-import fastify from 'fastify'
-import { env } from './env'
-
-const app = fastify({
-  logger: true,
-})
+import { env } from '../infra/config/env'
+import { app } from './app'
 
 app
   .listen({
